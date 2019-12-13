@@ -145,7 +145,7 @@ Response Headers|Collection|Collection of headers data returned in response.
 
 Input Parameter | Type | Required | Description
 ------------  | ------------- | ------------- | -------------
-none|||
+none| ------------- | ------------- | -------------
 &nbsp;
 
 Output Parameter | Type | Description
@@ -161,7 +161,7 @@ Response Headers|Collection|Collection of headers data returned in response.
 
 Input Parameter | Type | Required | Description
 ------------  | ------------- | ------------- | -------------
-none|||
+none| ------------- | ------------- | -------------
 &nbsp;
 
 Output Parameter | Type | Description
@@ -256,7 +256,7 @@ Message|Text|Status Message returned by the request.
 
 Input Parameter | Type | Required | Description
 ------------  | ------------- | ------------- | -------------
-none |||
+none | ------------- | ------------- | -------------
 &nbsp;
 
 Output Parameter | Type | Description
